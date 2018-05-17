@@ -1,4 +1,4 @@
-## An Earthology of Moving Landforms
+# An Earthology of Moving Landforms
 
 ![](https://github.com/abe-/landscape-prediction/blob/master/gifs/meanders-orig-pred-opt.gif)
 
@@ -13,7 +13,7 @@ This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Eartholo
 
 
 
-## Landscape Prediction
+# Landscape Prediction
 
 **Time dimension in satellite imagery**
 
@@ -35,7 +35,25 @@ This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Eartholo
 
 
 
-## PredNet
+# Video Prediction - Next Frame Prediction
+
+- Given a set of frames (10 frames) -> what is the next frame?
+
+- Two main approaches:
+
+-- ConvLSTM, Convolutional Long Short Term Memory Network
+
+-- GAN, Generative Adversarial Networks 
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+# PredNet
 
 "Deep Predictive Coding Networks for Video Prediction and Unsupervised Learning" 
 
@@ -52,7 +70,7 @@ Bill Lotter, Gabriel Kreiman, and David Cox (2016) -> [Github](https://coxlab.gi
 
 
 
-## Google Earth Engine - Timelapse
+# Google Earth Engine - Timelapse
 
 [https://earthengine.google.com/timelapse](https://earthengine.google.com/timelapse)
 
