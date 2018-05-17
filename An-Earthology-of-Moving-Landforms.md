@@ -181,7 +181,6 @@ where the datasets, the obtained models and the prediction results will be store
 
 6. [PREDICT] Now we have a model that is able to produce predictions from incoming sequences of images
 
-![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
 
 [f1, f2, f3,..., f10.png] **-> [ MODEL ] ->** [ f11, f12, f13, ....]
 
@@ -263,17 +262,17 @@ The PredNet video-predicting network is built on top of the Machine Learning pla
 Tensorflow installation steps can be found [here](https://www.tensorflow.org/versions/r1.2/install/install_linux#the_url_of_the_tensorflow_python_package). Summarized:
 
 **If LINUX with CPU only:**
-**```**
-**pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.2.1-cp27-none-linux_x86_64.whl**
-**```**
+```
+pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.2.1-cp27-none-linux_x86_64.whl
+```
 If LINUX with GPU:
 ```
 pip install --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.2.1-cp27-none-linux_x86_64.whl
 ```
 **If MAC with CPU only:**
-**```**
-**pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.2.1-py2-none-any.whl**
-**```**
+```
+pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.2.1-py2-none-any.whl
+```
 if MAC with GPU: (tensor flow v. 1.1 !!)
 ```
 pip install --upgrade https://storage.googleapis.com/tensorflow/mac/gpu/tensorflow_gpu-1.1.0-py2-none-any.whl
@@ -339,9 +338,6 @@ To export either the visualisations produced by this tool or the tiles themselve
 ```
 convert g???.png  -set delay 25  cn-orig-pred.gif
 ```
-<img src="https://raw.githubusercontent.com/abe-/landscape-prediction/master/gifs/gen0.gif" width="500px">
-
-
 
 
 
