@@ -1,4 +1,4 @@
-# An Earthology of Moving Landforms
+## An Earthology of Moving Landforms
 
 ![](https://github.com/abe-/landscape-prediction/blob/master/gifs/meanders-orig-pred-opt.gif)
 
@@ -13,7 +13,7 @@ This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Eartholo
 
 
 
-# Landscape Prediction
+## Landscape Prediction
 
 **Time dimension in satellite imagery**
 
@@ -35,13 +35,13 @@ This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Eartholo
 
 
 
-# PredNet
+## PredNet
 
 "Deep Predictive Coding Networks for Video Prediction and Unsupervised Learning" 
 
-Bill Lotter, Gabriel Kreiman, and David Cox (2016)
+Bill Lotter, Gabriel Kreiman, and David Cox (2016) -> [Github](https://coxlab.github.io/prednet/)
 
-![](https://coxlab.github.io/prednet/plots/caltech_montage_3.gif)
+![](https://coxlab.github.io/prednet/plots/caltech_montage_extrap_1.gif)
 
 
 
@@ -52,11 +52,11 @@ Bill Lotter, Gabriel Kreiman, and David Cox (2016)
 
 
 
-# Google Earth Engine - Timelapse
+## Google Earth Engine - Timelapse
 
 [https://earthengine.google.com/timelapse](https://earthengine.google.com/timelapse)
 
-<iframe width="1080" height="600" src="https://earthengine.google.com/iframes/timelapse_player_embed.html#v=45.889,7.82,11.551,latLng&t=2.90" frameborder="0"></iframe>
+![](https://mothership.sg/wp-content/uploads/2016/11/google-earth-timelapse-singapore.jpg)
 
 
 
@@ -68,5 +68,5 @@ Bill Lotter, Gabriel Kreiman, and David Cox (2016)
 
 
 
-
+## 
 
