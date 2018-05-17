@@ -166,16 +166,16 @@ where the datasets, the obtained models and the prediction results will be store
 
 
 
-# Steps in ML:
+# Steps in ML video prediction:
 
 
 1. [COLLECTING] First, we need to obtain and prepare datasets
 
 2. [PREPROCESS] Then, the data is processed into a suitable format for the NN to wok
 
-3. [TRAINING] Now the model can be trained
+3. [TRAINING] Now the model can be trained. This produces models able to produce frame t+1
 
-4. [FINETUNING] A second training to produce longer predictions
+4. [FINETUNING] A second training to produce longer predictions (between 5 and 10 frames ahead)
 
 5. [EVALUATION] Tests to visually check the predictions
 
@@ -361,13 +361,82 @@ python evaluate_future.py Data/Test/0270 -pf 32
 
 
 
+# Video Prediction and Earth Surfaces
 
-# Google Earth Engine - Timelapse
+- The archives of (USGS/NASA) Landsat 1-8 and (EU/ESA) Sentinel 2A contain 33 years of satellite imagery
 
-[https://earthengine.google.com/timelapse](https://earthengine.google.com/timelapse)
+- This data is offered as a service by Google Earth Engine -deeply connected to their cloud platforms
+
+- It is offered also as an interactive tool, the [Google Earth Timelapse](https://earthengine.google.com/timelapse)
+
+- Here, each frame represents a year. To predict frames means to predict future landscapes.
 
 ![](https://mothership.sg/wp-content/uploads/2016/11/google-earth-timelapse-singapore.jpg)
 
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+# Some examples:
+
+
+## Irrigation crops in Kansas
+
+Dataset: a large area of irrigated fields was downloaded and analyzed. 
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/irrigation-crops.gif" width=768px>
+
+
+## Meanders 
+
+Dataset: rivers in Peru and Brasil, tracked manually over Google's Timelapse
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/meanders-orig-pred-opt.gif" width=768px>
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/meanders-pred-pred-opt.gif" width=768px>
+
+
+## Water Dams in Spain
+
+Dataset: retrieved from a national public database 
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/dams-hm.gif" width=768px>
+
+
+
+
+
+
+
+# Point clouds
+
+### Terrapattern
+
+[http://terrapattern.com](http://terrapattern.com)
+
+"Similar-image search" for satellite photos. It's an open-source tool for discovering "patterns of interest" in unlabeled satellite imagery—a prototype for exploring the unmapped, and the unmappable (Golan Levin, David Newbury, Kyle McDonald et al.)
+
+![](http://www.terrapattern.com/images/demo_school_bus_depots.jpg)
+
+
+
+### Descartes Lab
+
+"A data refinery". Its geovisual search is a remake of Terrapattern: [https://www.descarteslabs.com/search.html](https://www.descarteslabs.com/search.html). No geojson exports of search results, though...
+
+
+
+### Sky Truth
+
+"If you can see it, you can change it". Sharing the view from space to motivate people to protect the environment.
+
+- Crowdsourced databases, such as [FrackFinder](http://frack.skytruth.org/frackfinder)
+
+- [https://www.skytruth.org/](https://www.skytruth.org/)
 
 
 
@@ -378,5 +447,75 @@ python evaluate_future.py Data/Test/0270 -pf 32
 
 
 
-## 
+# Extracting data
+
+### Orbital Insight
+
+<img src="https://cdn.satellitetoday.com/wp-content/uploads/2017/05/solutiuons_oil_carousel_01.jpg" width="650px">
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+
+# Time-based satellite and data-based moving images
+
+
+### EU Sentinel EOBrowser
+
+[https://apps.sentinel-hub.com/eo-browser/](https://apps.sentinel-hub.com/eo-browser/)
+
+
+
+### EarthTime.org
+
+By CMU Create at Carneggie Mellon, the developers of TimeMachine, the platform behind Google Earth Timelapse.
+
+[https://earthtime.org](https://earthtime.org)
+
+
+
+### Global Forest Watch
+
+"Forest monitoring designed for action"
+
+[https://www.globalforestwatch.org/map/3/15.00/27.00/ALL/grayscale/loss,forestgain,forest2000?tab=analysis-tab&begin=2001-01-01&end=2017-01-01&threshold=30&dont_analyze=true](https://www.globalforestwatch.org/map/3/15.00/27.00/ALL/grayscale/loss,forestgain,forest2000?tab=analysis-tab&begin=2001-01-01&end=2017-01-01&threshold=30&dont_analyze=true)
+
+
+### EarthNow.com
+
+"Our Earth in real time, all the time". Streaming services meant for (examples they cite):
+
+- Catch illegal fishing ships in the act
+
+- Watch hurricanes and typhoons as they evolve
+
+- Detect forest fires the moment they start
+
+- ...
+
+"Via a constellation of advanced imaging satellites, EarthNow will deliver an unprecedented and highly valuable user experience: continuous **real-time video of the Earth enhanced by machine intelligence**." 
+
+[http://earthnow.com](http://earthnow.com)
+
+
+
+### HyperScout - cosine.nl
+
+"HyperScout is the first ever miniaturized hyperspectral imager with its own brain." A product of a company specialised in nano and microsatellites, [cosine.nl](cosine.nl)
+
+[http://hyperscout.nl](http://hyperscout.nl/)
+
+
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
 
