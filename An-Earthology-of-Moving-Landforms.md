@@ -166,7 +166,8 @@ where the datasets, the obtained models and the prediction results will be store
 
 
 
-# Steps in ML:
+# Steps in ML:
+
 
 1. [COLLECTING] First, we need to obtain and prepare datasets
 
@@ -180,6 +181,8 @@ where the datasets, the obtained models and the prediction results will be store
 
 6. [PREDICT] Now we have a model that is able to produce predictions from incoming sequences of images
 
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
 [f1, f2, f3,..., f10.png] **-> [ MODEL ] ->** [ f11, f12, f13, ....]
 
 
@@ -192,9 +195,9 @@ where the datasets, the obtained models and the prediction results will be store
 
 # Let's populate the project with sample data:
 
-The folder **sample-data** contains a dataset of images of a procedurally animated animation. The source code of the generator, written in Processing, is available in the **generators** folder.
+The folder **sample-data** contains a dataset of images of a procedurally animated animation. The source code of the generator (Processing) is available in the **generators** folder.
 
-To train a model with this data, we need to copy these 3 directories (Train, Test, Val) to the Data directory of your landpred. For instance, if the project is named "sample" and we are inside its main folder, we would run:
+To train a model with this data, we need to copy these 3 directories (Train, Test, Val) to the Data directory of your landpred. For instance:
 ```
 cd LandPreds/sample
 cp -r ../../sample-data/* Data/
@@ -214,26 +217,151 @@ Now we might adjust some settings of the training process. This can be done by e
 This file stores the WIDTH and HEIGHT parameters of the predicted images. In order not to overload the memory of the computer, we are forced to used small sizes (128x128, 64x64, 170x128...)
 
 Other hyperparameters of the model can be configured here:
-NT=10         // Number of frames to take into account before prediction
-EXTRAP=5      // Predicted frames in the finetuning process
-NB_EPOCH=100  // Number of times the NN goes through a set of samples
-SAMPLES_PER_EPOCH=125  // Samples per epoch
-N_SEQ_VAL=32           // Number of validating sequences
-BATCH_SIZE=4           // Number of samples the NN analyses in parallel
-LR=0.002               // Learning rate
+
+```
+NT=10                  # Number of frames to take into account before prediction
+EXTRAP=5               # Predicted frames in the finetuning process
+NB_EPOCH=100           # Number of times the NN goes through a set of samples
+SAMPLES_PER_EPOCH=125  # Samples per epoch
+N_SEQ_VAL=32           # Number of validating sequences
+BATCH_SIZE=4           # Number of samples the NN analyses in parallel
+LR=0.002               # Learning rate
+```
 
 Let's setup with NB_EPOCH=10, SAMPLES_PER_EPOCH=10 and N_SEQ_VAL=2
 
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+# Pre-process the data
+
 Now we need to prepare the data to be analyzed by the neural network. To do this, we run the command:
+
 ```
 python process_data.py
 ```
+
 It will transform the images into matrices of numbers that will be conveniently store insided the Data folder as well.
 
 
 
 
 ![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+# Training. The ML dependencies - installing Tensorflow and Keras
+
+The PredNet video-predicting network is built on top of the Machine Learning platforms Keras (v2.0.6) and Tensorflow (v1.2.1).
+
+Tensorflow installation steps can be found [here](https://www.tensorflow.org/versions/r1.2/install/install_linux#the_url_of_the_tensorflow_python_package). Summarized:
+
+**If LINUX with CPU only:**
+**```**
+**pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.2.1-cp27-none-linux_x86_64.whl**
+**```**
+If LINUX with GPU:
+```
+pip install --upgrade https://storage.googleapis.com/tensorflow/linux/gpu/tensorflow_gpu-1.2.1-cp27-none-linux_x86_64.whl
+```
+**If MAC with CPU only:**
+**```**
+**pip install --upgrade https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.2.1-py2-none-any.whl**
+**```**
+if MAC with GPU: (tensor flow v. 1.1 !!)
+```
+pip install --upgrade https://storage.googleapis.com/tensorflow/mac/gpu/tensorflow_gpu-1.1.0-py2-none-any.whl
+```
+Now we proceed with the installation of Keras (and other dependencies that will be installed as well):
+```
+pip install keras==2.0.6
+pip install hickle
+pip install matplotlib
+pip install pillow
+```
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+
+### Training the model 
+
+Now we are able to train a model with the sample data:
+```
+python train.py
+```
+The process will display some useful information about how the learning evolves. When finished, it will have created a model inside the Models folder, and made a copy of it inside a separate folder.
+
+This model will have being trained to produce the t+1 frame of a sequence of frames. As we are interested in longer predictions, we need to train a bit more the model (to finetune it) so that is can extrapolate several future frames:
+```
+python  extrap_finetune.py
+```
+This will create two additional Model files, the ones corresponding to the finetuned model.
+
+
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+### Evaluating the model
+
+Finally, we need to test the model. To evaluate what the neural network has learnt we need to run:
+```
+python evaluate.py -ft EXTRAP_FRAME
+```
+where EXTRAP_FRAME is the frame number from where extrapolation will start to be produced. 
+
+This will produce a set of tests and plots displaying the prediction against the actual frames (the so-called "ground truth").
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/plot_4.png">
+
+The tests can be reviewed with a simple processing tool, "tests_viewer", that will animate the results:
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/gen0.gif" width="768">
+
+To export either the visualisations produced by this tool or the tiles themselves as a gif animation we have the convert tool provided by imagemagick:
+```
+convert g???.png  -set delay 25  cn-orig-pred.gif
+```
+<img src="https://raw.githubusercontent.com/abe-/landscape-prediction/master/gifs/gen0.gif" width="500px">
+
+
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+### Producing a longer extrapolation of the prediction
+
+A final script will allow us to produce with the extrap_finetuned model a longer extrapolation:
+```
+# python predict.py dir_of_test_imgs -pf number_of_frames_to_predict 
+
+python evaluate_future.py Data/Test/0270 -pf 32
+```
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/waves.gif" width="600px">
+---
+
 
 
 
