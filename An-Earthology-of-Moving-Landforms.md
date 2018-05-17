@@ -70,6 +70,25 @@ Bill Lotter, Gabriel Kreiman, and David Cox (2016) -> [Github](https://coxlab.gi
 
 
 
+
+# LandPreds: A wrapper on top of these video-prediction networks
+
+- It eases the creation of predictions
+
+- Tools for augmenting and randominsing data
+
+- Scrapers to download data from GEE Timelapse
+
+- Viewers and Generators
+
+![](https://github.com/abe-/landscape-prediction/raw/master/gifs/diffusion-64.gif | width=400)
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
 # Google Earth Engine - Timelapse
 
 [https://earthengine.google.com/timelapse](https://earthengine.google.com/timelapse)
