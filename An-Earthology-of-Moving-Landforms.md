@@ -41,9 +41,9 @@ This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Eartholo
 
 - Two main approaches:
 
--- ConvLSTM, Convolutional Long Short Term Memory Network
+  - ConvLSTM, Convolutional Long Short Term Memory Network
 
--- GAN, Generative Adversarial Networks 
+  - GAN, Generative Adversarial Networks 
 
 
 
