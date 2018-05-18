@@ -544,7 +544,7 @@ Also:
 
 
 
-### Descartes Lab
+### Descartes Lab
 
 "A data refinery". Its geovisual search is a remake of Terrapattern: [https://www.descarteslabs.com/search.html](https://www.descarteslabs.com/search.html). No geojson exports of search results, though...
 
