@@ -398,6 +398,13 @@ Dataset: a large area of irrigated fields was downloaded and analyzed.
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/irrigation-crops.gif" width=768px>
 
+This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Earthology-of-Moving-Landforms
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
 
 
 ## Fast meandering rivers
@@ -408,6 +415,17 @@ Dataset: rivers in Peru and Brasil, tracked manually over Google's Timelapse
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/meanders-orig-pred-opt.gif" width=768px>
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/meanders-pred-pred-opt.gif" width=768px>
+
+This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Earthology-of-Moving-Landforms
+
+This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Earthology-of-Moving-Landforms
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
 
 
 ## Water reservoirs in Spain
@@ -432,11 +450,13 @@ Dataset: Wikipedia (manually); [OpenSourceCoal.org](opensourcecoal.org/df_coal_p
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/browncoal.png" width="400px">
 
 
+
 ### Meandering activity of the rivers of the Ganges basin
 
 Dataset: Manually tracked from Google TimeLapse
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/ganges.png" width="400px">
+
 
 
 ### Crawling dunes in the Sahara desert
@@ -446,11 +466,15 @@ Dataset: A bbox area downloaded procedurally. BBoxes (obtained via the tool [BBo
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/dunes.png" width="400px">
 
 
+
+
 ### Retreating glaciers
 
 Dataset: [World Glacier Inventory](https://nsidc.org/data/glacier_inventory/query.html)
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/glacier.png" width="400px">
+
+
 
 
 ### Agricultural activity around the Nile
@@ -460,11 +484,14 @@ Dataset: Manually tracked from Google TimeLapse
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/nile.png" width="400px">
 
 
+
+
 ### Chinese cities
 
 Dataset: online database. Low zoom.
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/cn-cities.png" width="400px">
+
 
 
 ### US cities
@@ -473,7 +500,9 @@ Dataset: online database. Higher zoom.
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/usa-cities.png" width="400px">
 
- 
+
+
+
 ### Deforestation in the Amazons 
 
 Dataset: A set of bbox areas downloaded procedurally
@@ -487,7 +516,7 @@ Dataset: Videos downloaded from archive.org
 
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/clouds.png" width="400px">
 
-  
+
 Also:
 - Crops in Kansas
     
