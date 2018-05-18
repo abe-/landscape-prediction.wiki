@@ -375,7 +375,7 @@ python evaluate_future.py Data/Test/0270 -pf 32
 
 # Video Prediction and Earth Surfaces
 
-![](https://mothership.sg/wp-content/uploads/2016/11/google-earth-timelapse-singapore.jpg)
+<img src="https://mothership.sg/wp-content/uploads/2016/11/google-earth-timelapse-singapore.jpg" width="500px">
 
 - The archives of (USGS/NASA) Landsat 1-8 and (EU/ESA) Sentinel 2A contain 33 years of satellite imagery
 
