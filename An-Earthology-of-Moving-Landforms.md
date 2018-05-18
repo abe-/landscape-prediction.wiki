@@ -544,9 +544,21 @@ Also:
 
 
 
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
 ### Descartes Lab
 
 "A data refinery". Its geovisual search is a remake of Terrapattern: [https://www.descarteslabs.com/search.html](https://www.descarteslabs.com/search.html). No geojson exports of search results, though...
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
 
 
 
@@ -591,6 +603,12 @@ Also:
 
 
 
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
 ### EarthTime.org
 
 By CMU Create at Carneggie Mellon, the developers of TimeMachine, the platform behind Google Earth Timelapse.
@@ -599,11 +617,23 @@ By CMU Create at Carneggie Mellon, the developers of TimeMachine, the platform b
 
 
 
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
 ### Global Forest Watch
 
 "Forest monitoring designed for action"
 
 [https://www.globalforestwatch.org/map/3/15.00/27.00/ALL/grayscale/loss,forestgain,forest2000?tab=analysis-tab&begin=2001-01-01&end=2017-01-01&threshold=30&dont_analyze=true](https://www.globalforestwatch.org/map/3/15.00/27.00/ALL/grayscale/loss,forestgain,forest2000?tab=analysis-tab&begin=2001-01-01&end=2017-01-01&threshold=30&dont_analyze=true)
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
 
 
 ### EarthNow.com
@@ -621,6 +651,12 @@ By CMU Create at Carneggie Mellon, the developers of TimeMachine, the platform b
 "Via a constellation of advanced imaging satellites, EarthNow will deliver an unprecedented and highly valuable user experience: continuous **real-time video of the Earth enhanced by machine intelligence**." 
 
 [http://earthnow.com](http://earthnow.com)
+
+
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
 
 
 
