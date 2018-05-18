@@ -6,6 +6,9 @@ Notes pad: https://etherpad.servus.at/p/moving-landforms
 
 This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Earthology-of-Moving-Landforms
 
+A recent presentation by Jussi Parikka about the project: https://youtu.be/aAMo3bxZVkw?t=8h7m16s
+
+
 
 
 ![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
