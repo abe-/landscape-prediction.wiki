@@ -356,7 +356,7 @@ A final script will allow us to produce with the extrap_finetuned model a longer
 python evaluate_future.py Data/Test/0270 -pf 32
 ```
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/waves.gif" width="600px">
----
+
 
 
 
@@ -399,7 +399,9 @@ Dataset: a large area of irrigated fields was downloaded and analyzed.
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/irrigation-crops.gif" width=768px>
 
 
-## Fast meandering rivers
+
+## Fast meandering rivers
+
 
 Dataset: rivers in Peru and Brasil, tracked manually over Google's Timelapse
 
@@ -408,13 +410,94 @@ Dataset: rivers in Peru and Brasil, tracked manually over Google's Timelapse
 <img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/meanders-pred-pred-opt.gif" width=768px>
 
 
-## Water Dams in Spain
+## Water reservoirs in Spain
 
 Dataset: retrieved from a national public database 
 
-<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/dams-hm.gif" width=768px>
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/dams-e100.gif" width=768px>
 
 
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
+
+
+
+
+# Available datasets to analyze today:
+
+### Browncoal mining
+
+Dataset: Wikipedia (manually); [OpenSourceCoal.org](opensourcecoal.org/df_coal_production.php)
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/browncoal.png" width="400px">
+
+
+### Meandering activity of the rivers of the Ganges basin
+
+Dataset: Manually tracked from Google TimeLapse
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/ganges.png" width="400px">
+
+
+### Crawling dunes in the Sahara desert
+
+Dataset: A bbox area downloaded procedurally. BBoxes (obtained via the tool [BBoxFinder](http://bboxfinder.com)) can be introduced in the settings file and transformed into a downloadable point-list file via the script _tiled-coords.py_.
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/dunes.png" width="400px">
+
+
+### Retreating glaciers
+
+Dataset: [World Glacier Inventory](https://nsidc.org/data/glacier_inventory/query.html)
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/glacier.png" width="400px">
+
+
+### Agricultural activity around the Nile
+
+Dataset: Manually tracked from Google TimeLapse
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/nile.png" width="400px">
+
+
+### Chinese cities
+
+Dataset: online database. Low zoom.
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/cn-cities.png" width="400px">
+
+
+### US cities
+   
+Dataset: online database. Higher zoom.
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/usa-cities.png" width="400px">
+
+ 
+### Deforestation in the Amazons 
+
+Dataset: A set of bbox areas downloaded procedurally
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/deforestation.png" width="400px">
+
+
+### Timelapse video: cloud timelapses
+
+Dataset: Videos downloaded from archive.org
+
+<img src="https://github.com/abe-/landscape-prediction/raw/master/gifs/clouds.png" width="400px">
+
+  
+Also:
+- Crops in Kansas
+    
+- dams in Spain
+    
+- Ice cover around the North Pole (Russia, Greenland, 
+
+
+
+![](https://github.com/abe-/landscape-prediction/blob/master/gifs/bk.gif)
 
 
 
