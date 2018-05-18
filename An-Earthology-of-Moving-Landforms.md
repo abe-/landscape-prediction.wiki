@@ -8,6 +8,8 @@ This presentation: https://github.com/abe-/landscape-prediction/wiki/An-Eartholo
 
 A recent presentation by Jussi Parikka about the project: https://youtu.be/aAMo3bxZVkw?t=8h7m16s
 
+Notes on the previous transmediale workshop: https://github.com/abe-/landscape-prediction
+
 
 
 
