@@ -591,7 +591,7 @@ Also:
 
 
 
-### EarthTime.org
+### EarthTime.org
 
 By CMU Create at Carneggie Mellon, the developers of TimeMachine, the platform behind Google Earth Timelapse.
 
@@ -606,7 +606,7 @@ By CMU Create at Carneggie Mellon, the developers of TimeMachine, the platform b
 [https://www.globalforestwatch.org/map/3/15.00/27.00/ALL/grayscale/loss,forestgain,forest2000?tab=analysis-tab&begin=2001-01-01&end=2017-01-01&threshold=30&dont_analyze=true](https://www.globalforestwatch.org/map/3/15.00/27.00/ALL/grayscale/loss,forestgain,forest2000?tab=analysis-tab&begin=2001-01-01&end=2017-01-01&threshold=30&dont_analyze=true)
 
 
-### EarthNow.com
+### EarthNow.com
 
 "Our Earth in real time, all the time". Streaming services meant for (examples they cite):
 
