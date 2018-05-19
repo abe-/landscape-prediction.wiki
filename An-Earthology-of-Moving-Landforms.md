@@ -244,7 +244,13 @@ Let's setup with NB_EPOCH=10, SAMPLES_PER_EPOCH=10 and N_SEQ_VAL=2
 
 # Pre-process the data
 
-Now we need to prepare the data to be analyzed by the neural network. To do this, we run the command:
+Now we need to prepare the data to be analyzed by the neural network. To do this, we need to install some python dependencies:
+```
+pip install numpy
+pip install scipy
+pip install pillow
+```
+And then run the command:
 
 ```
 python process_data.py
@@ -287,7 +293,6 @@ Now we proceed with the installation of Keras (and other dependencies that will 
 pip install keras==2.0.6
 pip install hickle
 pip install matplotlib
-pip install pillow
 ```
 
 
